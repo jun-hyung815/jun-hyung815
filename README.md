@@ -131,4 +131,3 @@ ROS + Jetson + Raspberry Pi + STM32 기반 **자율 이동 운반 로봇**
 
 # **CONTACT**
 📧 Email : **try9151@naver.com**  
-📱 Phone : **010-8411-7429**  
